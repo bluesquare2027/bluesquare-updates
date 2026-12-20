@@ -1,7 +1,7 @@
 {
-  "build": 7,
-  "version": "2027.04",
+  "build": 11,
+  "version": "2027.08",
   "schema": 1,
-  "notes": "Mise a jour des connaissances : plugins tiers, temoignages clients et liens vers l'aide en ligne.",
-  "sig": "o/gK5TmtiJ3qWjIsx91teN9YEwlwColBGB3z/5oMYbNvDDN2peN8pk/R/8vC7aVTdwOaLS9K0ob8OW8M+pr1AQ=="
+  "notes": "Point Tech du Mois - Juillet 2026 (FR/EN) : certification partenaire, Help Center IA, webinaires et demo ZW3D WuKong 2027, migration de donnees, FAQ ZWCAD et ZW3D CAM",
+  "sig": "WoYu7+0iaH8768kMnuU9m/pQ+OZHfBwcfuQyQuNT3FxSkUxCd7ATQo/esNAs4nOMfhIYxhmL2hxgo4TDXxIVDg=="
 }
